@@ -1,0 +1,4 @@
+tract-x86_64-unknown-linux-musl-0.21.15.tgz  96ca32f2b3f2cb266c6314c604053773adee6bace2f426644dd0565383d66969
+tract (binary, extracted)                    574bc46c9e58582635f5f70055ee09035bbf2af8ce25189e61523256204b37d2
+upstream source                              https://github.com/sonos/tract/releases/tag/0.21.15
+verified by                                  Andrii Antoniuk, 2026-05-29
